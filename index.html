@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="intro">HELLO, I'M</p>
+
+        <h1>Imalsha Sewwandi</h1>
+
+        <h2>Software Engineering Graduate</h2>
+
+        <p class="description">
+            I am passionate about software development
+            and creating innovative digital solutions.
+            I enjoy learning new technologies and
+            solving real-world problems.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">View My Projects</a>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+    <div class="section-heading">
+        <h2>About Me</h2>
+        <p>Get to know me</p>
+    </div>
+
+    <div class="about-content">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            I am a Software Engineering graduate
+            with a BSc (Hons) in Software Engineering
+            from Birmingham City University.
+        </p>
+
+        <p>
+            I have a strong interest in software development,
+            problem-solving and learning new technologies.
+            I enjoy building applications and exploring
+            innovative solutions to real-world problems.
+        </p>
+
+        <p>
+            I am always looking for opportunities to
+            improve my technical knowledge and gain
+            practical experience.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="skills" class="skills">
+
+    <div class="section-heading">
+        <h2>My Technical Skills</h2>
+        <p>Technologies I work with</p>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Java</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>PHP</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQLite</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java EE</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>EJB</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>JMS</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects" class="projects">
+
+    <div class="section-heading">
+        <h2>My Projects</h2>
+        <p>Some of my recent work</p>
+    </div>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+
+            <h3>E-Commerce Web Application</h3>
+
+            <p>
+                An online shopping application that allows
+                users to browse products, manage shopping carts
+                and complete purchases.
+            </p>
+
+            <button class="project-btn" onclick="openModal('project1')">
+                View Details
+            </button>
+
+            <p class="technologies">
+                Technologies: PHP, MySQL, HTML, CSS
+            </p>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <h3>Online Auction System</h3>
+
+            <p>
+                A multi-user auction system that allows users
+                to participate in online bidding with
+                notification features.
+            </p>
+
+            <button class="project-btn" onclick="openModal('project2')">
+                View Details
+            </button>
+
+            <p class="technologies">
+                Technologies: Java EE, EJB, JMS
+            </p>
+
+
+        </div>
+
+
+        <div class="project-card">
+
+            <h3>Mobile Application</h3>
+
+            <p>
+                A mobile application developed with
+                user-friendly interfaces and interactive
+                application features.
+            </p>
+
+            <button class="project-btn" onclick="openModal('project3')">
+                View Details
+            </button>
+
+            <p class="technologies">
+                Technologies: React Native, Expo
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Project Modal -->
+
+<div id="project-modal" class="modal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" onclick="closeModal()">
+            &times;
+        </button>
+
+        <h2 id="modal-title">Project Title</h2>
+
+        <p id="modal-description">
+            Project description goes here.
+        </p>
+
+    </div>
+
+</div>
+<section id="resume" class="resume">
+
+    <div class="section-heading">
+        <h2>My Resume</h2>
+        <p>My educational and professional background</p>
+    </div>
+
+    <div class="resume-content">
+
+        <p>
+            Interested in learning more about my
+            education, technical skills and projects?
+        </p>
+
+        <a href="assets/Imalsha_CV.pdf"
+           class="resume-button" download>
+            Download My CV
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <div class="section-heading">
+        <h2>Get In Touch</h2>
+        <p>Let's connect and work together</p>
+    </div>
+
+    <div class="contact-content">
+
+        <p>
+            Feel free to contact me for opportunities,
+            collaborations or professional inquiries.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:sewwandiimalsha21@gmail.com">
+                Email Me
+            </a>
+
+            <a href="https://github.com/ImaSew"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/imalsha-sewwandi-40675a279/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Imalsha.</a>
+        <button class="menu-toggle" id="menu-toggle">
+            ☰
+        </button>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle">Light Mode</button>
+    </nav>
+</header>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            Imalsha.
+        </div>
+
+        <p>Software Engineering Portfolio</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Imalsha Sewwandi. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
